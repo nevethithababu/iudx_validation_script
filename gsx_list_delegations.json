@@ -1101,6 +1101,50 @@
                 },
                 "id": "346c9298-ae22-404e-882e-a9d659fe0ef4"
             }
+        },
+        {
+            "id": "ae85ced6-3abe-466c-9a4b-5fbe12bb51ea",
+            "url": "geoserver.dx.geospatial.org.in",
+            "role": "provider",
+            "server": "UGIX Geoserver",
+            "owner": {
+                "email": "growth@satyukt.com",
+                "name": {
+                    "firstName": "Manisha",
+                    "lastName": "Shetty"
+                },
+                "id": "90de37dc-cba9-468f-ad59-38e7d3abcabc"
+            },
+            "user": {
+                "email": "ugix.delegate@datakaveri.org",
+                "name": {
+                    "firstName": "ugix",
+                    "lastName": "delegate"
+                },
+                "id": "346c9298-ae22-404e-882e-a9d659fe0ef4"
+            }
+        },
+        {
+            "id": "cb0d2398-f61a-4045-a31a-8c85e0b0931f",
+            "url": "geoserver.dx.geospatial.org.in",
+            "role": "provider",
+            "server": "UGIX Geoserver",
+            "owner": {
+                "email": "ksrsac-gok@karnataka.gov.in",
+                "name": {
+                    "firstName": "Dr Rajesh",
+                    "lastName": "N L"
+                },
+                "id": "37e57bf4-3780-4372-9c8d-a1ba4ab2c54f"
+            },
+            "user": {
+                "email": "ugix.delegate@datakaveri.org",
+                "name": {
+                    "firstName": "ugix",
+                    "lastName": "delegate"
+                },
+                "id": "346c9298-ae22-404e-882e-a9d659fe0ef4"
+            }
         }
     ]
 }
