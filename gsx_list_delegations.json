@@ -1145,6 +1145,50 @@
                 },
                 "id": "346c9298-ae22-404e-882e-a9d659fe0ef4"
             }
+        },
+        {
+            "id": "2858baa9-6422-46df-a33d-79d043741ac3",
+            "url": "geoserver.dx.geospatial.org.in",
+            "role": "provider",
+            "server": "UGIX Geoserver",
+            "owner": {
+                "email": "digipin@indiapost.gov.in",
+                "name": {
+                    "firstName": "Gokul",
+                    "lastName": "C.V"
+                },
+                "id": "0f9a0c40-e5fd-49c8-9c5a-f4bd4201a209"
+            },
+            "user": {
+                "email": "ugix.delegate@datakaveri.org",
+                "name": {
+                    "firstName": "ugix",
+                    "lastName": "delegate"
+                },
+                "id": "346c9298-ae22-404e-882e-a9d659fe0ef4"
+            }
+        },
+        {
+            "id": "33800782-3201-4745-9640-71572f8af41f",
+            "url": "geoserver.dx.geospatial.org.in",
+            "role": "provider",
+            "server": "UGIX Geoserver",
+            "owner": {
+                "email": "asjasrotia@yahoo.co.uk",
+                "name": {
+                    "firstName": "Avtar Singh",
+                    "lastName": "Jasrotia "
+                },
+                "id": "e7a15dc5-f29f-4028-94dc-cc3f5edfecae"
+            },
+            "user": {
+                "email": "ugix.delegate@datakaveri.org",
+                "name": {
+                    "firstName": "ugix",
+                    "lastName": "delegate"
+                },
+                "id": "346c9298-ae22-404e-882e-a9d659fe0ef4"
+            }
         }
     ]
 }
